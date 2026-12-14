@@ -1,0 +1,4 @@
+// Copyright (c) 2026 The Stdlib Authors. License is Apache-2.0: http://www.apache.org/licenses/LICENSE-2.0
+/// <reference types="./index.d.ts" />
+import e from"https://cdn.jsdelivr.net/gh/stdlib-js/utils-define-nonenumerable-read-only-property@esm/index.mjs";import t from"https://cdn.jsdelivr.net/gh/stdlib-js/strided-base-stride2offset@esm/index.mjs";import r from"https://cdn.jsdelivr.net/gh/stdlib-js/strided-base-reinterpret-complex64@esm/index.mjs";import s from"https://cdn.jsdelivr.net/gh/stdlib-js/complex-float32-real@esm/index.mjs";import d from"https://cdn.jsdelivr.net/gh/stdlib-js/complex-float32-imag@esm/index.mjs";function i(e,t,i,n,m,o){var l,p,a,f,j,c,h;if(e<=0)return n;for(p=s(t),a=d(t),f=s(i),j=d(i),l=r(n,0),c=2*o,m*=2,h=0;h<e;h++)l[c]===p&&l[c+1]===a&&(l[c]=f,l[c+1]=j),c+=m;return n}function n(e,r,s,d,n){return i(e,r,s,d,n,t(e,n))}e(n,"ndarray",i);export{n as default,i as ndarray};
+//# sourceMappingURL=index.mjs.map
